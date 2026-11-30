@@ -129,16 +129,16 @@
     <div class="wrap">
       <h2 class="ft-h">9 things, one app</h2>
       <div class="ft-grid ft-3">
-        <div class="ft-c" id="staff"><b>Staff files</b><span>One personnel record per person.</span><button type="button" class="tlo-say" data-tello="tile-staff"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="training"><b>Training hours</b><span>40 initial, 20 a year, administrator CE. Who is short, and on what.</span><button type="button" class="tlo-say" data-tello="feat-training"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="expirations"><b>Expiry alerts</b><span>CPR, TB, LiveScan: warned before they lapse.</span><button type="button" class="tlo-say" data-tello="tile-alerts"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="readiness"><b>DSS checklist</b><span>Your dates, a score that moves.</span><button type="button" class="tlo-say" data-tello="tile-checklist"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="vault"><b>Document vault</b><span>Facility and staff papers. No resident files.</span><button type="button" class="tlo-say" data-tello="feat-vault"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="incidents"><b>Incident log</b><span>LIC 624, without resident health info.</span><button type="button" class="tlo-say" data-tello="feat-incidents"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="staff-roles"><b>Own login for everyone</b><span>Five roles. No shared logins.</span><button type="button" class="tlo-say" data-tello="tile-roles"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="multi-site"><b>More than one home</b><span>Switch homes, records kept separate.</span><button type="button" class="tlo-say" data-tello="tile-homes"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <div class="ft-c" id="daily-brief"><b>Tello daily briefing</b><span>What needs attention today.</span><button type="button" class="tlo-say" data-tello="tile-tello"><span class="tlo-mini" aria-hidden="true"></span>Tello explains</button></div>
-        <a class="ft-c" id="binder" href="https://binder.title22.app/" style="text-decoration:none;color:inherit"><b>Resident Binder</b><span>MAR, ADL and resident records — the daily binder, on the phone. $5 per resident.</span><span style="font-weight:600;color:#0F6E56">See the binder →</span></a>
+        <div class="ft-c" id="staff"><img src="/assets/feat-staff.jpg" alt="Title22 app — Staff files" loading="lazy"><div class="ft-t"><b>Staff files</b><span>One personnel record per person.</span></div></div>
+        <div class="ft-c" id="training"><img src="/assets/feat-training.jpg" alt="Title22 app — Training hours" loading="lazy"><div class="ft-t"><b>Training hours</b><span>40 initial, 20 a year, administrator CE. Who is short, and on what.</span></div></div>
+        <div class="ft-c" id="expirations"><img src="/assets/feat-expiry.jpg" alt="Title22 app — Expiry alerts" loading="lazy"><div class="ft-t"><b>Expiry alerts</b><span>CPR, TB, LiveScan: warned before they lapse.</span></div></div>
+        <div class="ft-c" id="readiness"><img src="/assets/feat-checklist.jpg" alt="Title22 app — DSS checklist" loading="lazy"><div class="ft-t"><b>DSS checklist</b><span>Your dates, a score that moves.</span></div></div>
+        <div class="ft-c" id="vault"><img src="/assets/feat-vault.jpg" alt="Title22 app — Document vault" loading="lazy"><div class="ft-t"><b>Document vault</b><span>Facility and staff papers. No resident files.</span></div></div>
+        <div class="ft-c" id="incidents"><img src="/assets/feat-incidents.jpg" alt="Title22 app — Incident log" loading="lazy"><div class="ft-t"><b>Incident log</b><span>LIC 624, without resident health info.</span></div></div>
+        <div class="ft-c" id="staff-roles"><img src="/assets/feat-roles.jpg" alt="Title22 app — Own login for everyone" loading="lazy"><div class="ft-t"><b>Own login for everyone</b><span>Five roles. No shared logins.</span></div></div>
+        <div class="ft-c" id="multi-site"><img src="/assets/feat-homes.jpg" alt="Title22 app — More than one home" loading="lazy"><div class="ft-t"><b>More than one home</b><span>Switch homes, records kept separate.</span></div></div>
+        <div class="ft-c" id="daily-brief"><img src="/assets/feat-tello.jpg" alt="Title22 app — Tello daily briefing" loading="lazy"><div class="ft-t"><b>Tello daily briefing</b><span>What needs attention today.</span></div></div>
+        <a class="ft-c" id="binder" href="https://binder.title22.app/" style="text-decoration:none;color:inherit"><img src="/assets/feat-binder.jpg" alt="Resident Binder — the MAR page" loading="lazy"><div class="ft-t"><b>Resident Binder</b><span>MAR, ADL and resident records — the daily binder, on the phone. $5 per resident.</span><span style="font-weight:600;color:#0F6E56">See the binder →</span></div></a>
       </div>
       <div class="price-strip" style="margin-top:2.2rem;border:2px solid #143c31;border-radius:14px;padding:1.2rem 1.4rem;background:#fbf7f0">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;font-size:16px;line-height:1.5">
@@ -151,6 +151,10 @@
       <style>
         .ft-c span{font-size:15.5px;line-height:1.55}
         .pvband p{font-size:17px;line-height:1.6}
+        .ft-c{padding:0;overflow:hidden}
+        .ft-c img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:top;display:block;border-bottom:1px solid #d8e2dc}
+        .ft-c .ft-t{padding:12px 14px 15px}
+        .ft-c .ft-t b{display:block;margin-bottom:2px}
       </style>
       <details class="hq" style="margin-top:2rem"><summary>What Title22 does not hold</summary><p>No resident records, no medications, no MAR, no LIC 601 or 602A. So no business associate agreement is needed.</p></details>
       <details class="hq"><summary>Does the AI give medical advice?</summary><p>Never. No clinical or dosage advice. Only documentation and compliance.</p></details>
