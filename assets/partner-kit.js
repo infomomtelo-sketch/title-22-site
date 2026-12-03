@@ -1,7 +1,7 @@
 /* Title22 partner media kit.
    Draws every image in the browser with the partner's own link and QR code.
-   Claims used here are the approved ones only: no resident records, no
-   medications, no compliance guarantees. Change wording in COPY, not in the
+   Claims used here are the approved ones only: no resident records in the
+   core, no medications in the core, no compliance guarantees. Change wording in COPY, not in the
    drawing code. */
 (function () {
   'use strict';
@@ -29,7 +29,7 @@
   var COPY = {
     disclose: 'Partner link: I may earn a commission if you subscribe.',
     discloseTrainer: 'Your instructor is a Title22 partner and may earn a commission if you subscribe.',
-    noPhi: 'No resident health information. No card to start.'
+    noPhi: 'No resident health information in the core. No card to start.'
   };
 
   /* ---------------- drawing helpers ---------------- */
@@ -205,15 +205,15 @@
     var L = s.url.replace('https://', '');
     var out = [
       { t: 'Caption for the 30-second video', when: 'Post with "Title22 in 30 seconds". On Instagram or TikTok, put the link in your bio or the first comment.',
-        x: 'Licensing visits can come without warning. Title22 warns you before a CPR card, TB test or LiveScan lapses, shows a DSS readiness checklist with your own dates, and Tello tells you each morning, in plain words, what needs you today. It holds no resident health information.\n\n' + s.days + ' days free through my link, no card: ' + L + '\n\nFollow Title22 for short how-to videos: title-22.com/follow\n\n#ad I earn a commission if you subscribe. #RCFE #assistedliving #California' },
+        x: 'Licensing visits can come without warning. Title22 warns you before a CPR card, TB test or LiveScan lapses, shows a DSS readiness checklist with your own dates, and Tello tells you each morning, in plain words, what needs you today. It holds no resident health information in its core service.\n\n' + s.days + ' days free through my link, no card: ' + L + '\n\nFollow Title22 for short how-to videos: title-22.com/follow\n\n#ad I earn a commission if you subscribe. #RCFE #assistedliving #California' },
       { t: 'Facebook or LinkedIn post', when: 'Post with the square image or the Tello video.',
-        x: 'If you run a care home in California, or you\'re about to, this is worth a look.\n\nTitle22 keeps staff files, training hours and clearances in one place, and warns you before a CPR card, TB test or LiveScan lapses. It holds no resident health information.\n\nThrough my link you get ' + s.days + ' days free, no card: ' + L + '\n\nFor short how-to videos, follow Title22: title-22.com/follow\n\nPartner link: I earn a commission if you subscribe.' },
+        x: 'If you run a care home in California, or you\'re about to, this is worth a look.\n\nTitle22 keeps staff files, training hours and clearances in one place, and warns you before a CPR card, TB test or LiveScan lapses. It holds no resident health information in its core service.\n\nThrough my link you get ' + s.days + ' days free, no card: ' + L + '\n\nFor short how-to videos, follow Title22: title-22.com/follow\n\nPartner link: I earn a commission if you subscribe.' },
       { t: 'Instagram or TikTok caption', when: 'Put the link in your bio or the first comment.',
         x: 'Getting ready for your first DSS visit? Title22 keeps staff records, training and clearances in one place and warns you before anything lapses. ' + s.days + ' days free through my link: ' + L + '\n\nFollow Title22 for short how-to videos: title-22.com/follow\n\n#ad I earn a commission if you subscribe. #RCFE #assistedliving #California' },
       { t: 'Text or DM to someone you know', when: 'One person at a time, someone who knows you.',
         x: 'Hi [name], you mentioned staff paperwork is a headache. Take a look at Title22. It tracks staff files, training and clearances and warns you before anything expires. My link gets you ' + s.days + ' days free, no card: ' + L + '\nShort how-to videos: follow Title22: title-22.com/follow\n(Full disclosure: I\'m a Title22 partner, so I earn a commission if you subscribe.)' },
       { t: 'Email', when: 'Subject: A tool for staff records before DSS visits',
-        x: 'Hi [name],\n\nI wanted to pass along Title22. It keeps a care home\'s staff files, training hours and clearances in one place, shows the facility and staff requirements with your own dates against them, and warns you before a certification lapses. It holds no resident health information.\n\nIf you sign up through my link, the free trial is ' + s.days + ' days, with no card:\n' + s.url + '\n\nSign up right after opening the link, in the same browser, so the longer trial sticks.\n\nFor short how-to videos and DSS tips, follow Title22: title-22.com/follow\n\nFull disclosure: I\'m a Title22 partner and earn a commission if you subscribe.\n\n[your name]' }
+        x: 'Hi [name],\n\nI wanted to pass along Title22. It keeps a care home\'s staff files, training hours and clearances in one place, shows the facility and staff requirements with your own dates against them, and warns you before a certification lapses. It holds no resident health information in its core service.\n\nIf you sign up through my link, the free trial is ' + s.days + ' days, with no card:\n' + s.url + '\n\nSign up right after opening the link, in the same browser, so the longer trial sticks.\n\nFor short how-to videos and DSS tips, follow Title22: title-22.com/follow\n\nFull disclosure: I\'m a Title22 partner and earn a commission if you subscribe.\n\n[your name]' }
     ];
     if (s.role === 'trainer') out.unshift(
       { t: 'Message to your class', when: 'Email or LMS announcement, and say it in class with the slide up.',
