@@ -24,7 +24,7 @@
 
 - Staff training courses (in partnership with Community Training Connection, a CDSS-approved training organization): 44 courses, 117.5 hours, priced by licensed beds — $20/month (1–6 beds), $35/month (7–15), $60/month (16–49), $100/month (50+).
 - Tello Staff: a schedule board and Today's Board (coverage, reminders) for each home. Free for your first 30 days, then $10/month per home — only if you turn it on.
-- Resident Binder: the residents' side — the paper resident binder on a screen: one binder per resident (MAR, PRN records, ADL charting, daily logs, the LIC 622 medication page) plus a Daily Binder for the whole home. Resident records live in a separate store covered by a business associate agreement, apart from Title22's database. It opens inside Title22 after the home signs one agreement. $30/month per home, or $20/month per home with any package.
+- MAR + ADL: the residents' side — the paper resident binder on a screen: one binder per resident (MAR, PRN records, ADL charting, daily logs, the LIC 622 medication page) plus a Daily Binder for the whole home. Resident records live in a separate store covered by a business associate agreement, apart from Title22's database. It opens inside Title22 after the home signs one agreement. $5 per resident per month, or $20/month per home with any package.
 
 ## Trainer and partner program
 
@@ -43,4 +43,4 @@
 
 ## Who runs it
 
-Title22 is built from real facility operations, with requirements guided by a certified California RCFE administrator. Business address: 5287 N Tisha Ave, Fresno, CA 93723. Contact: hello@title-22.com.
+Title22 is built from real facility operations, with requirements guided by a certified California RCFE administrator. Contact: hello@title-22.com.
