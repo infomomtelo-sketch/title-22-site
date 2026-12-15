@@ -14,6 +14,7 @@
 .t22nav .menu small{font-size:.8rem;color:var(--muted);line-height:1.35}
 .t22nav .menu .all{border-top:1px solid var(--line);margin-top:.3rem;padding-top:.6rem;display:block;font-weight:600;font-size:.88rem;color:var(--pine)}
 .t22nav .cta{margin-left:.5rem}
+@media (min-width:62rem){.t22nav{gap:0}.t22nav .top{padding-left:.45rem;padding-right:.45rem;white-space:nowrap}}
 .t22burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;min-width:44px;min-height:44px;font-size:1.3rem;color:var(--ink);cursor:pointer}
 @media (max-width:60rem){
   .t22burger{display:inline-flex;align-items:center;justify-content:center}
