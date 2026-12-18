@@ -57,6 +57,13 @@
     display: flex;
     flex-direction: column;
   }
+
+  /* Whole price boxes are tappable (Eli, 2026-12-18): the link inside stretches over its card. */
+  .price-card{position:relative}
+  .price-card .card-go{display:inline-block;margin-top:.4rem;font-weight:700;color:var(--pine,#2f4a3d);text-decoration:none;font-size:1.02rem}
+  .price-card .card-go::after{content:"";position:absolute;inset:0;border-radius:inherit}
+  .price-card:hover,.price-card:focus-within{box-shadow:0 4px 16px rgba(30,50,40,.18)}
+  .price-card .card-go:focus-visible{outline:3px solid var(--pine,#2f4a3d);outline-offset:4px}
   .price-card.featured { border-color: var(--pine); border-width: 2px; position: relative; }
   .price-card.tier { background: var(--sage); }
   .price-card .plan-name { font-family: "Zilla Slab", serif; font-weight: 700; font-size: 1.2rem; margin-bottom: 0.25rem; }
@@ -201,6 +208,7 @@
             <li>Tello, the AI compliance assistant, and her daily briefing</li>
             <li>Start free — no card, nothing to cancel; your first home stays free, and training is the step up</li>
           </ul>
+          <a class="card-go" href="https://title22.app/?src=pricing-1home">Start free — 1 Home, $29/month →</a>
           
         </div>
 
@@ -217,6 +225,7 @@
             <li>Tello answers from whichever facility you are in</li>
             <li>Start free — no card, nothing to cancel; your first home stays free, and training is the step up</li>
           </ul>
+          <a class="card-go" href="https://title22.app/?src=pricing-2-5homes">Start free — 2–5 Homes, $79/month →</a>
           
         </div>
         <div class="price-card">
@@ -231,6 +240,7 @@
             <li>Staff, training and certifications kept per facility</li>
             <li>Start free — no card, nothing to cancel; your first home stays free, and training is the step up</li>
           </ul>
+          <a class="card-go" href="https://title22.app/?src=pricing-6plus">Start free — 6+ Homes, $139/month →</a>
         </div>
       </div>
 
@@ -417,21 +427,25 @@
           <div class="plan-name">Small</div>
           <div class="plan-amt">$20<small> / month</small></div>
           <p class="plan-sub">1–6 licensed beds · per Home</p>
+          <a class="card-go" href="https://title22-addon-pay.pages.dev/">See the add-on →</a>
         </div>
         <div class="price-card tier">
           <div class="plan-name">Medium</div>
           <div class="plan-amt">$35<small> / month</small></div>
           <p class="plan-sub">7–15 licensed beds · per Home</p>
+          <a class="card-go" href="https://title22-addon-pay.pages.dev/">See the add-on →</a>
         </div>
         <div class="price-card tier">
           <div class="plan-name">Large</div>
           <div class="plan-amt">$60<small> / month</small></div>
           <p class="plan-sub">16–49 licensed beds · per Home</p>
+          <a class="card-go" href="https://title22-addon-pay.pages.dev/">See the add-on →</a>
         </div>
         <div class="price-card tier">
           <div class="plan-name">Extra large</div>
           <div class="plan-amt">$100<small> / month</small></div>
           <p class="plan-sub">50+ licensed beds · per Home</p>
+          <a class="card-go" href="https://title22-addon-pay.pages.dev/">See the add-on →</a>
         </div>
       </div>
       <p style="max-width:56rem;margin:1rem auto 0">Buying ICTP, CEU, or other courses directly from CTC instead? Title22 homes save 10% with code <b>T22SAVES10</b>.</p>
