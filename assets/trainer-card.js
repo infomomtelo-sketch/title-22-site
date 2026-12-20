@@ -20,7 +20,7 @@
   d.className = 't22tc';
   d.setAttribute('role', 'complementary');
   d.setAttribute('aria-label', 'Join as a trainer');
-  d.innerHTML = '<b>Teach care home staff?</b>A free practice class and your own page for students.<br>' +
+  d.innerHTML = '<b>CDSS-approved trainer?</b>A free practice class and your own page for your students.<br>' +
     '<a class="go" href="https://title22.app/?trainer=1&utm_source=site-card#signup">Join as a trainer</a>' +
     '<button type="button" aria-label="Close">\u00d7</button>';
   d.querySelector('button').addEventListener('click', function () {
