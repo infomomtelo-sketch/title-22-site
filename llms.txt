@@ -24,7 +24,7 @@
 
 - Staff training courses (in partnership with Community Training Connection, a CDSS-approved training organization): 44 courses, 117.5 hours, priced by licensed beds — $20/month (1–6 beds), $35/month (7–15), $60/month (16–49), $100/month (50+).
 - Tello Staff: a schedule board and Today's Board (coverage, reminders) for each home. Free for your first 30 days, then $10/month per home — only if you turn it on.
-- MAR + ADL: the residents' side — the paper resident binder on a screen: one binder per resident (MAR, PRN records, ADL charting, daily logs, the LIC 622 medication page) plus a Daily Binder for the whole home. Resident records live in a separate store covered by a business associate agreement, apart from Title22's database. It opens inside Title22 after the home signs one agreement. $5 per resident per month, or $20/month per home with any package.
+- MAR + ADL: the residents' side — the paper resident binder on a screen: one binder per resident (MAR, PRN records, ADL charting, daily logs, the LIC 622 medication page) plus a Daily Binder for the whole home. Resident records live in a separate store covered by a business associate agreement, apart from Title22's database. It opens inside Title22 after the home signs one agreement. $5 per resident per month; the first 2 residents in each home are free.
 
 ## Trainer and partner program
 
@@ -39,7 +39,7 @@
 - [Videos](https://title-22.com/videos): short explainers, including Meet Tello and the 30-second overview.
 - [Affiliates and trainers](https://title-22.com/affiliates): the partner program — 90-day student trials and 20% recurring commission.
 - [The app](https://title22.app/): sign in, start free, open the no-signup sample home, or ask Tello a question as a guest.
-- [The Resident Binder](https://binder.title22.app/): the residents' side of Title22 — MAR, ADL charting, and daily resident records.
+- [Sample Resident Binder](https://binder.title22.app/): a sample-only preview with invented records. The live MAR + ADL opens inside the app at title22.app.
 
 ## Who runs it
 
